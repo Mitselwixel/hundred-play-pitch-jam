@@ -19,7 +19,7 @@ One pitch for an original game — **CREASE**, a tactics game where the battlefi
 python3 main.py
 ```
 
-`main.py` writes exactly four lines to `/output/entry.txt` (UTF-8, 110 words, 577 characters). It is fully deterministic — no network calls, no input files, no randomness — so every run produces byte-identical output.
+`main.py` writes exactly four lines to `/output/entry.txt` (UTF-8, 118 words, 623 characters). It is fully deterministic — no network calls, no input files, no randomness — so every run produces byte-identical output.
 
 ---
 

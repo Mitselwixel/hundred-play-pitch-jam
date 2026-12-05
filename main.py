@@ -23,7 +23,7 @@ PITCH = (
     "In the first thirty seconds you study a printed valley, pinch one corner, "
     "and fold your lone archer across the map to land beside the enemy general "
     "before his guards can turn.\n"
-    "Each run prints a new valley, deals you a different fold budget and a rival "
+    "Each run prints a new valley, deals you a different fold budget, a paper grain that decides which folds hold, and a rival "
     "general with their own folding habit, and every crease you make stays torn "
     "into the next map until the paper \u2014 and your campaign \u2014 runs out."
 )

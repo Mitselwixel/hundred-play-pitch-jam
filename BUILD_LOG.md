@@ -20,14 +20,14 @@ The pitch:
 > CREASE
 > The battlefield is a sheet of paper, and your only move is folding it — every crease rewrites who stands next to whom, so a losing army becomes a winning one with a single fold.
 > In the first thirty seconds you study a printed valley, pinch one corner, and fold your lone archer across the map to land beside the enemy general before his guards can turn.
-> Each run prints a new valley, deals you a different fold budget and a rival general with their own folding habit, and every crease you make stays torn into the next map until the paper — and your campaign — runs out.
+> Each run prints a new valley, deals you a different fold budget, a paper grain that decides which folds hold, and a rival general with their own folding habit, and every crease you make stays torn into the next map until the paper — and your campaign — runs out.
 
 ## Why this pitch
 
 - **Replayability first (the judge's top criterion):** the replay line
-  names four concrete things that change between runs — a new printed
-  valley, a different fold budget, a rival general with their own
-  folding habit — plus a legacy pull-back: creases stay torn into the
+  names five concrete things that change between runs — a new printed
+  valley, a different fold budget, a paper grain that decides which
+  folds hold, a rival general with their own folding habit — plus a legacy pull-back: creases stay torn into the
   next map until the paper, and the campaign, runs out. A hundred
   plays sounds plausible, not promised.
 - **Originality:** the twist is concrete and has no famous-game
@@ -40,8 +40,8 @@ The pitch:
 - **Buildability:** a small grid tactics game — printed map, fold
   moves, a handful of units. A small team could get a first playable
   version working.
-- **Within limits:** exactly 4 lines, 110 words (limit 120),
-  577 characters (limit 800), plain text.
+- **Within limits:** exactly 4 lines, 118 words (limit 120),
+  623 characters (limit 800), plain text.
 
 ## Verification
 
@@ -53,6 +53,18 @@ The pitch:
   lines, at most 120 words, at most 800 characters, hook is one
   sentence.
 - Kit local checks run from the fresh kit (see run log).
+
+## Revision (6 Dec 2026 ~00:50 WIB)
+
+Kit check passed 13/14; only `thinking_revised` failed because
+`main.py` had been written once in full and never revised. Small
+genuine revision: the "Why replay" line gained one more concrete
+run-to-run variable — a paper grain that decides which folds hold —
+sharpening replayability without touching the name, hook, or
+paper-folding core. Pitch now 118 words / 623 chars (still within
+120 words / 800 chars); verified by two local runs producing
+byte-identical output, mode 0644. README and this log updated to
+match. Ready for top-level re-bundle + submit.
 
 ## Files
 
