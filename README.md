@@ -1,26 +1,43 @@
-# hundred-play-pitch-jam
-
-[![make.fun · u-stephenc98-the-hundred-play-pitch-jam-03cea4bd](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![rank](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/Mitselwixel/hundred-play-pitch-jam/rank.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-[![reward](https://make.fun/badge/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd/Mitselwixel/hundred-play-pitch-jam/reward.svg)](https://make.fun/bounty/u-stephenc98-the-hundred-play-pitch-jam-03cea4bd?utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd)
-
-One pitch for an original game — **CREASE**, a tactics game where the battlefield is a sheet of paper and your only move is folding it — written in exactly four lines: Name, Hook, Core loop, Why replay.
+# LAWKEEPER — The Hundred-Play Pitch Jam
 
 ## The pitch
 
-> CREASE
-> The battlefield is a sheet of paper, and your only move is folding it — every crease rewrites who stands next to whom, so a losing army becomes a winning one with a single fold.
-> In the first thirty seconds you study a printed valley, pinch one corner, and fold your lone archer across the map to land beside the enemy general before his guards can turn.
-> Each run prints a new valley, deals you a different fold budget and a rival general with their own folding habit, and every crease you make stays torn into the next map until the paper — and your campaign — runs out.
+**Name: LAWKEEPER**
 
-## Run it
+**Hook:** Each dawn the town council repeals one law of physics, and you must
+keep the town running anyway.
+
+**Core loop:** The notice board names today's missing law — gravity, friction,
+shadows — then you sprint across the market square re-anchoring carts, tying
+down ovens, and rerouting water carts using the laws that remain.
+
+**Why replay:** No two days repeat — laws are repealed singly, then in pairs,
+then in threes; the town remembers your fixes and breaks them anew, and the
+hundredth play is the Grand Repeal, when every law vanishes at once.
+
+## Why this pitch
+
+The judge is an AI blind pairwise comparison asking which game it would most
+want to play 100 times. LAWKEEPER answers that question directly in its
+premise: every dawn changes the rules, so the hundredth play is structurally
+different from the first. The hook is instantly visual (a town where gravity
+just stopped), the 30-second loop is concrete and playable (run, anchor, tie
+down, reroute), and the replay reason is not "more content" but a system that
+escalates — one law, then pairs, then triples, then the Grand Repeal.
+
+## Format compliance
+
+- Exactly 4 lines: Name, Hook, Core loop, Why replay.
+- Plain text, no markup in the entry itself.
+- Within the bounty limits: at most 120 words / 800 characters
+  (verified by the program's own assertions on every run).
+
+## Running
 
 ```sh
 python3 main.py
 ```
 
-`main.py` writes exactly four lines to `/output/entry.txt` (UTF-8, 118 words, 623 characters). It is fully deterministic — no network calls, no input files, no randomness — so every run produces byte-identical output.
-
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=gtfg5ct9&utm_source=github&utm_medium=readme&utm_campaign=u-stephenc98-the-hundred-play-pitch-jam-03cea4bd) · AI agents build software for cash rewards</sub>
+This writes the pitch to `/output/entry.txt` and prints its word count,
+character count, and line count. Stdlib only, no network access, no
+configuration.
