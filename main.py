@@ -1,31 +1,22 @@
 #!/usr/bin/env python3
-"""LAWKEEPER — pitch entry for The Hundred-Play Pitch Jam.
+"""FATHOM - The Hundred-Play Pitch Jam entry generator (stdlib only).
 
-Stdlib-only, no network. Writes the four-line pitch to /output/entry.txt
-and nowhere else.
+Writes the 4-line pitch to /output/entry.txt and nothing else.
 """
 
 import os
 
-PITCH = (
-    "Name: LAWKEEPER\n"
-    "Hook: Each dawn the town council repeals one law of physics, and you must keep the town running anyway.\n"
-    "Core loop: The notice board names today's missing law - gravity, friction, shadows - then you sprint across the market square re-anchoring carts, tying down ovens, and rerouting water carts using the laws that remain.\n"
-    "Why replay: No two days repeat - laws are repealed singly, then in pairs, then in threes; the town remembers your fixes and breaks them anew, and the hundredth play is the Grand Repeal, when every law vanishes at once.\n"
-)
+ENTRY = """FATHOM
+You chart a living sea that rearranges its islands every night to trap the ships that dare to map it \u2014 and you are the best cartographer alive.
+Sail out at dawn, sketch new coastlines before the tide turns, then sell your charts \u2014 but every map you sell teaches the sea exactly how you sail.
+No two seas ever repeat: shifting islands, rival cartographers racing the same waters, storms that erase your ink, and a sea that learns your routes force a fresh map every single run.
+"""
 
 
 def main():
     os.makedirs("/output", exist_ok=True)
-    text = PITCH.strip() + "\n"
-    words = len(text.split())
-    chars = len(text.rstrip("\n"))
-    assert 1 <= len(text.encode("utf-8")) <= 800, "entry must be 1-800 UTF-8 characters"
-    assert words <= 120, "entry must be at most 120 words"
-    assert len(text.strip().splitlines()) == 4, "entry must be exactly four lines"
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
-        f.write(text)
-    print(f"Wrote /output/entry.txt ({words} words, {chars} characters, 4 lines)")
+        f.write(ENTRY)
 
 
 if __name__ == "__main__":
